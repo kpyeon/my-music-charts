@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-02 17:05:56",
+    "last_updated": "2026-12-03 21:15:33",
     "kpop": [],
     "jpop": [
         {
@@ -59,23 +59,23 @@
         },
         {
             "rank": 12,
-            "title": "ハッピーエンド",
-            "artist": "back number"
-        },
-        {
-            "rank": 13,
             "title": "爆裂愛してる",
             "artist": "M!LK"
         },
         {
+            "rank": 13,
+            "title": "ハッピーエンド",
+            "artist": "back number"
+        },
+        {
             "rank": 14,
-            "title": "IRIS OUT",
-            "artist": "米津玄師"
+            "title": "ザッツ!超常",
+            "artist": "M!LK"
         },
         {
             "rank": 15,
-            "title": "ザッツ!超常",
-            "artist": "M!LK"
+            "title": "IRIS OUT",
+            "artist": "米津玄師"
         },
         {
             "rank": 16,
@@ -89,18 +89,18 @@
         },
         {
             "rank": 18,
+            "title": "lulu.",
+            "artist": "Mrs. GREEN APPLE"
+        },
+        {
+            "rank": 19,
             "title": "HAPPY BIRTHDAY",
             "artist": "back number"
         },
         {
-            "rank": 19,
+            "rank": 20,
             "title": "高嶺の花子さん",
             "artist": "back number"
-        },
-        {
-            "rank": 20,
-            "title": "lulu.",
-            "artist": "Mrs. GREEN APPLE"
         }
     ]
 }
