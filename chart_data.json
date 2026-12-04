@@ -1,6 +1,107 @@
 {
-    "last_updated": "2026-12-03 21:15:33",
-    "kpop": [],
+    "last_updated": "2026-12-04 10:51:19",
+    "kpop": [
+        {
+            "rank": 1,
+            "title": "체포하겠어",
+            "artist": "아일릿"
+        },
+        {
+            "rank": 2,
+            "title": "NEON",
+            "artist": "A2O & A2O LITE"
+        },
+        {
+            "rank": 3,
+            "title": "Love Options",
+            "artist": "베스티"
+        },
+        {
+            "rank": 4,
+            "title": "With",
+            "artist": "리센느"
+        },
+        {
+            "rank": 5,
+            "title": "꿈꾸던 어른이 되었나요?",
+            "artist": "머무르"
+        },
+        {
+            "rank": 6,
+            "title": "REDRED",
+            "artist": "코르티스"
+        },
+        {
+            "rank": 7,
+            "title": "백화요란 (Inside Out)",
+            "artist": "리센느"
+        },
+        {
+            "rank": 8,
+            "title": "KISS N TELL",
+            "artist": "aespa"
+        },
+        {
+            "rank": 9,
+            "title": "RUDE!",
+            "artist": "Hearts2Hearts"
+        },
+        {
+            "rank": 10,
+            "title": "Angel Bite",
+            "artist": "투모로우바이투게더"
+        },
+        {
+            "rank": 11,
+            "title": "삐그덕 (feat. 아이유)",
+            "artist": "Crush"
+        },
+        {
+            "rank": 12,
+            "title": "LOVE ATTACK",
+            "artist": "리센느"
+        },
+        {
+            "rank": 13,
+            "title": "It's Me",
+            "artist": "아일릿"
+        },
+        {
+            "rank": 14,
+            "title": "하지하지마",
+            "artist": "GOT7"
+        },
+        {
+            "rank": 15,
+            "title": "SUN KISS",
+            "artist": "튜이드"
+        },
+        {
+            "rank": 16,
+            "title": "Rose (feat. Skinny Brown & Homeboy)",
+            "artist": "양홍원"
+        },
+        {
+            "rank": 17,
+            "title": "사랑한 만큼",
+            "artist": "팀"
+        },
+        {
+            "rank": 18,
+            "title": "Lemon Tang",
+            "artist": "Hearts2Hearts"
+        },
+        {
+            "rank": 19,
+            "title": "Ling Ling",
+            "artist": "검정치마"
+        },
+        {
+            "rank": 20,
+            "title": "All I Want for Christmas Is You",
+            "artist": "Mariah Carey"
+        }
+    ],
     "jpop": [
         {
             "rank": 1,
@@ -14,18 +115,18 @@
         },
         {
             "rank": 3,
-            "title": "しわあわせ",
-            "artist": "Vaundy"
-        },
-        {
-            "rank": 4,
             "title": "You’re Under Arrest",
             "artist": "ILLIT"
         },
         {
-            "rank": 5,
+            "rank": 4,
             "title": "It's Me",
             "artist": "ILLIT"
+        },
+        {
+            "rank": 5,
+            "title": "しわあわせ",
+            "artist": "Vaundy"
         },
         {
             "rank": 6,
@@ -54,18 +155,18 @@
         },
         {
             "rank": 11,
-            "title": "ヒロイン",
-            "artist": "back number"
-        },
-        {
-            "rank": 12,
             "title": "爆裂愛してる",
             "artist": "M!LK"
         },
         {
-            "rank": 13,
-            "title": "ハッピーエンド",
+            "rank": 12,
+            "title": "ヒロイン",
             "artist": "back number"
+        },
+        {
+            "rank": 13,
+            "title": "IRIS OUT",
+            "artist": "米津玄師"
         },
         {
             "rank": 14,
@@ -74,23 +175,23 @@
         },
         {
             "rank": 15,
-            "title": "IRIS OUT",
-            "artist": "米津玄師"
+            "title": "ハッピーエンド",
+            "artist": "back number"
         },
         {
             "rank": 16,
+            "title": "lulu.",
+            "artist": "Mrs. GREEN APPLE"
+        },
+        {
+            "rank": 17,
             "title": "クリスマスソング",
             "artist": "back number"
         },
         {
-            "rank": 17,
+            "rank": 18,
             "title": "ブルーアンバー",
             "artist": "back number"
-        },
-        {
-            "rank": 18,
-            "title": "lulu.",
-            "artist": "Mrs. GREEN APPLE"
         },
         {
             "rank": 19,
