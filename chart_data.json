@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-05 03:12:25",
+    "last_updated": "2026-12-06 02:51:12",
     "kpop": [],
     "jpop": [
         {
@@ -19,23 +19,23 @@
         },
         {
             "rank": 4,
-            "title": "しわあわせ",
-            "artist": "Vaundy"
-        },
-        {
-            "rank": 5,
             "title": "It's Me",
             "artist": "ILLIT"
         },
         {
+            "rank": 5,
+            "title": "しわあわせ",
+            "artist": "Vaundy"
+        },
+        {
             "rank": 6,
-            "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
-            "artist": "YAO"
+            "title": "好きすぎて滅!",
+            "artist": "M!LK"
         },
         {
             "rank": 7,
-            "title": "好きすぎて滅!",
-            "artist": "M!LK"
+            "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
+            "artist": "YAO"
         },
         {
             "rank": 8,
@@ -49,12 +49,12 @@
         },
         {
             "rank": 10,
-            "title": "花束",
-            "artist": "back number"
+            "title": "告白",
+            "artist": "Ayumu Imazu"
         },
         {
             "rank": 11,
-            "title": "ヒロイン",
+            "title": "花束",
             "artist": "back number"
         },
         {
@@ -64,42 +64,42 @@
         },
         {
             "rank": 13,
+            "title": "ヒロイン",
+            "artist": "back number"
+        },
+        {
+            "rank": 14,
             "title": "IRIS OUT",
             "artist": "米津玄師"
         },
         {
-            "rank": 14,
+            "rank": 15,
             "title": "ザッツ!超常",
             "artist": "M!LK"
         },
         {
-            "rank": 15,
+            "rank": 16,
             "title": "ハッピーエンド",
             "artist": "back number"
         },
         {
-            "rank": 16,
+            "rank": 17,
             "title": "クリスマスソング",
             "artist": "back number"
         },
         {
-            "rank": 17,
+            "rank": 18,
             "title": "ブルーアンバー",
             "artist": "back number"
         },
         {
-            "rank": 18,
+            "rank": 19,
             "title": "lulu.",
             "artist": "Mrs. GREEN APPLE"
         },
         {
-            "rank": 19,
-            "title": "HAPPY BIRTHDAY",
-            "artist": "back number"
-        },
-        {
             "rank": 20,
-            "title": "高嶺の花子さん",
+            "title": "HAPPY BIRTHDAY",
             "artist": "back number"
         }
     ]
