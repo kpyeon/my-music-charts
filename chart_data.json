@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-07 02:56:19",
+    "last_updated": "2026-12-08 07:20:16",
     "kpop": [
         {
             "rank": 1,
@@ -18,18 +18,18 @@
         },
         {
             "rank": 4,
+            "title": "Love is Blind",
+            "artist": "코드 쿤스트 & 정국"
+        },
+        {
+            "rank": 5,
             "title": "꿈꾸던 어른이 되었나요?",
             "artist": "머무르"
         },
         {
-            "rank": 5,
+            "rank": 6,
             "title": "With",
             "artist": "리센느"
-        },
-        {
-            "rank": 6,
-            "title": "Love is Blind (feat. Jung Kook)",
-            "artist": "코드 쿤스트"
         },
         {
             "rank": 7,
@@ -53,8 +53,8 @@
         },
         {
             "rank": 11,
-            "title": "삐그덕 (feat. 아이유)",
-            "artist": "Crush"
+            "title": "Angel Bite",
+            "artist": "투모로우바이투게더"
         },
         {
             "rank": 12,
@@ -63,38 +63,38 @@
         },
         {
             "rank": 13,
-            "title": "It's Me",
-            "artist": "아일릿"
-        },
-        {
-            "rank": 14,
             "title": "하지하지마",
             "artist": "GOT7"
         },
         {
+            "rank": 14,
+            "title": "삐그덕 (feat. 아이유)",
+            "artist": "Crush"
+        },
+        {
             "rank": 15,
-            "title": "Angel Bite",
-            "artist": "투모로우바이투게더"
+            "title": "It's Me",
+            "artist": "아일릿"
         },
         {
             "rank": 16,
+            "title": "Prankstar",
+            "artist": "코드 쿤스트 & DPR IAN"
+        },
+        {
+            "rank": 17,
             "title": "사랑한 만큼",
             "artist": "팀"
         },
         {
-            "rank": 17,
+            "rank": 18,
             "title": "Ling Ling",
             "artist": "검정치마"
         },
         {
-            "rank": 18,
+            "rank": 19,
             "title": "All I Want for Christmas Is You",
             "artist": "Mariah Carey"
-        },
-        {
-            "rank": 19,
-            "title": "Rose (feat. Skinny Brown & Homeboy)",
-            "artist": "양홍원"
         },
         {
             "rank": 20,
@@ -102,5 +102,106 @@
             "artist": "튜이드"
         }
     ],
-    "jpop": []
+    "jpop": [
+        {
+            "rank": 1,
+            "title": "Yes! 東京 (feat. SUPER★DRAGON, Sakurashimeji, ONE N' ONLY, BUDDiiS, ICEx & Lienel)",
+            "artist": "EBiDAN (恵比寿学園男子部), 超特急, M!LK & 原因は自分にある。"
+        },
+        {
+            "rank": 2,
+            "title": "結び",
+            "artist": "Ayumu Imazu"
+        },
+        {
+            "rank": 3,
+            "title": "You’re Under Arrest",
+            "artist": "ILLIT"
+        },
+        {
+            "rank": 4,
+            "title": "It's Me",
+            "artist": "ILLIT"
+        },
+        {
+            "rank": 5,
+            "title": "告白",
+            "artist": "Ayumu Imazu"
+        },
+        {
+            "rank": 6,
+            "title": "しわあわせ",
+            "artist": "Vaundy"
+        },
+        {
+            "rank": 7,
+            "title": "好きすぎて滅!",
+            "artist": "M!LK"
+        },
+        {
+            "rank": 8,
+            "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
+            "artist": "YAO"
+        },
+        {
+            "rank": 9,
+            "title": "ライラック",
+            "artist": "Mrs. GREEN APPLE"
+        },
+        {
+            "rank": 10,
+            "title": "Brand New",
+            "artist": "Mrs. GREEN APPLE"
+        },
+        {
+            "rank": 11,
+            "title": "爆裂愛してる",
+            "artist": "M!LK"
+        },
+        {
+            "rank": 12,
+            "title": "花束",
+            "artist": "back number"
+        },
+        {
+            "rank": 13,
+            "title": "ヒロイン",
+            "artist": "back number"
+        },
+        {
+            "rank": 14,
+            "title": "IRIS OUT",
+            "artist": "米津玄師"
+        },
+        {
+            "rank": 15,
+            "title": "ザッツ!超常",
+            "artist": "M!LK"
+        },
+        {
+            "rank": 16,
+            "title": "ハッピーエンド",
+            "artist": "back number"
+        },
+        {
+            "rank": 17,
+            "title": "クリスマスソング",
+            "artist": "back number"
+        },
+        {
+            "rank": 18,
+            "title": "ブルーアンバー",
+            "artist": "back number"
+        },
+        {
+            "rank": 19,
+            "title": "HAPPY BIRTHDAY",
+            "artist": "back number"
+        },
+        {
+            "rank": 20,
+            "title": "lulu.",
+            "artist": "Mrs. GREEN APPLE"
+        }
+    ]
 }
