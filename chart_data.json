@@ -1,5 +1,106 @@
 {
-    "last_updated": "2026-12-10 10:03:40",
+    "last_updated": "2026-12-11 11:15:02",
     "kpop": [],
-    "jpop": []
+    "jpop": [
+        {
+            "rank": 1,
+            "title": "Yes! 東京 (feat. SUPER★DRAGON, Sakurashimeji, ONE N' ONLY, BUDDiiS, ICEx & Lienel)",
+            "artist": "EBiDAN (恵比寿学園男子部), 超特急, M!LK & 原因は自分にある。"
+        },
+        {
+            "rank": 2,
+            "title": "結び",
+            "artist": "Ayumu Imazu"
+        },
+        {
+            "rank": 3,
+            "title": "You’re Under Arrest",
+            "artist": "ILLIT"
+        },
+        {
+            "rank": 4,
+            "title": "It's Me",
+            "artist": "ILLIT"
+        },
+        {
+            "rank": 5,
+            "title": "告白",
+            "artist": "Ayumu Imazu"
+        },
+        {
+            "rank": 6,
+            "title": "しわあわせ",
+            "artist": "Vaundy"
+        },
+        {
+            "rank": 7,
+            "title": "好きすぎて滅!",
+            "artist": "M!LK"
+        },
+        {
+            "rank": 8,
+            "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
+            "artist": "YAO"
+        },
+        {
+            "rank": 9,
+            "title": "ライラック",
+            "artist": "Mrs. GREEN APPLE"
+        },
+        {
+            "rank": 10,
+            "title": "Brand New",
+            "artist": "Mrs. GREEN APPLE"
+        },
+        {
+            "rank": 11,
+            "title": "花束",
+            "artist": "back number"
+        },
+        {
+            "rank": 12,
+            "title": "ヒロイン",
+            "artist": "back number"
+        },
+        {
+            "rank": 13,
+            "title": "爆裂愛してる",
+            "artist": "M!LK"
+        },
+        {
+            "rank": 14,
+            "title": "クリスマスソング",
+            "artist": "back number"
+        },
+        {
+            "rank": 15,
+            "title": "IRIS OUT",
+            "artist": "米津玄師"
+        },
+        {
+            "rank": 16,
+            "title": "ハッピーエンド",
+            "artist": "back number"
+        },
+        {
+            "rank": 17,
+            "title": "ザッツ!超常",
+            "artist": "M!LK"
+        },
+        {
+            "rank": 18,
+            "title": "ブルーアンバー",
+            "artist": "back number"
+        },
+        {
+            "rank": 19,
+            "title": "HAPPY BIRTHDAY",
+            "artist": "back number"
+        },
+        {
+            "rank": 20,
+            "title": "高嶺の花子さん",
+            "artist": "back number"
+        }
+    ]
 }
