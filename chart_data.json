@@ -1,6 +1,107 @@
 {
-    "last_updated": "2026-12-11 11:15:02",
-    "kpop": [],
+    "last_updated": "2026-12-12 11:34:54",
+    "kpop": [
+        {
+            "rank": 1,
+            "title": "체포하겠어",
+            "artist": "아일릿"
+        },
+        {
+            "rank": 2,
+            "title": "Love is Blind",
+            "artist": "코드 쿤스트 & 정국"
+        },
+        {
+            "rank": 3,
+            "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
+            "artist": "식케이 & 릴 모쉬핏"
+        },
+        {
+            "rank": 4,
+            "title": "NEON",
+            "artist": "A2O & A2O LITE"
+        },
+        {
+            "rank": 5,
+            "title": "Love Options",
+            "artist": "베스티"
+        },
+        {
+            "rank": 6,
+            "title": "꿈꾸던 어른이 되었나요?",
+            "artist": "머무르"
+        },
+        {
+            "rank": 7,
+            "title": "With",
+            "artist": "리센느"
+        },
+        {
+            "rank": 8,
+            "title": "KISS N TELL",
+            "artist": "aespa"
+        },
+        {
+            "rank": 9,
+            "title": "REDRED",
+            "artist": "코르티스"
+        },
+        {
+            "rank": 10,
+            "title": "RUDE!",
+            "artist": "Hearts2Hearts"
+        },
+        {
+            "rank": 11,
+            "title": "백화요란 (Inside Out)",
+            "artist": "리센느"
+        },
+        {
+            "rank": 12,
+            "title": "LOVE ATTACK",
+            "artist": "리센느"
+        },
+        {
+            "rank": 13,
+            "title": "Prankstar",
+            "artist": "코드 쿤스트 & DPR IAN"
+        },
+        {
+            "rank": 14,
+            "title": "It's Me",
+            "artist": "아일릿"
+        },
+        {
+            "rank": 15,
+            "title": "하지하지마",
+            "artist": "GOT7"
+        },
+        {
+            "rank": 16,
+            "title": "OK OK OK (feat. ZICO)",
+            "artist": "식케이 & 릴 모쉬핏"
+        },
+        {
+            "rank": 17,
+            "title": "삐그덕 (feat. 아이유)",
+            "artist": "Crush"
+        },
+        {
+            "rank": 18,
+            "title": "사랑한 만큼",
+            "artist": "팀"
+        },
+        {
+            "rank": 19,
+            "title": "Angel Bite",
+            "artist": "투모로우바이투게더"
+        },
+        {
+            "rank": 20,
+            "title": "Heavy Serenade",
+            "artist": "NMIXX"
+        }
+    ],
     "jpop": [
         {
             "rank": 1,
@@ -39,13 +140,13 @@
         },
         {
             "rank": 8,
-            "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
-            "artist": "YAO"
+            "title": "ライラック",
+            "artist": "Mrs. GREEN APPLE"
         },
         {
             "rank": 9,
-            "title": "ライラック",
-            "artist": "Mrs. GREEN APPLE"
+            "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
+            "artist": "YAO"
         },
         {
             "rank": 10,
@@ -54,18 +155,18 @@
         },
         {
             "rank": 11,
-            "title": "花束",
-            "artist": "back number"
-        },
-        {
-            "rank": 12,
             "title": "ヒロイン",
             "artist": "back number"
         },
         {
-            "rank": 13,
+            "rank": 12,
             "title": "爆裂愛してる",
             "artist": "M!LK"
+        },
+        {
+            "rank": 13,
+            "title": "花束",
+            "artist": "back number"
         },
         {
             "rank": 14,
