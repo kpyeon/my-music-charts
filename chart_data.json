@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-12 11:34:54",
+    "last_updated": "2026-12-13 09:20:56",
     "kpop": [
         {
             "rank": 1,
@@ -13,18 +13,18 @@
         },
         {
             "rank": 3,
+            "title": "Love Options",
+            "artist": "베스티"
+        },
+        {
+            "rank": 4,
             "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
             "artist": "식케이 & 릴 모쉬핏"
         },
         {
-            "rank": 4,
+            "rank": 5,
             "title": "NEON",
             "artist": "A2O & A2O LITE"
-        },
-        {
-            "rank": 5,
-            "title": "Love Options",
-            "artist": "베스티"
         },
         {
             "rank": 6,
@@ -73,135 +73,34 @@
         },
         {
             "rank": 15,
-            "title": "하지하지마",
-            "artist": "GOT7"
-        },
-        {
-            "rank": 16,
-            "title": "OK OK OK (feat. ZICO)",
-            "artist": "식케이 & 릴 모쉬핏"
-        },
-        {
-            "rank": 17,
-            "title": "삐그덕 (feat. 아이유)",
-            "artist": "Crush"
-        },
-        {
-            "rank": 18,
             "title": "사랑한 만큼",
             "artist": "팀"
         },
         {
-            "rank": 19,
-            "title": "Angel Bite",
-            "artist": "투모로우바이투게더"
-        },
-        {
-            "rank": 20,
-            "title": "Heavy Serenade",
-            "artist": "NMIXX"
-        }
-    ],
-    "jpop": [
-        {
-            "rank": 1,
-            "title": "Yes! 東京 (feat. SUPER★DRAGON, Sakurashimeji, ONE N' ONLY, BUDDiiS, ICEx & Lienel)",
-            "artist": "EBiDAN (恵比寿学園男子部), 超特急, M!LK & 原因は自分にある。"
-        },
-        {
-            "rank": 2,
-            "title": "結び",
-            "artist": "Ayumu Imazu"
-        },
-        {
-            "rank": 3,
-            "title": "You’re Under Arrest",
-            "artist": "ILLIT"
-        },
-        {
-            "rank": 4,
-            "title": "It's Me",
-            "artist": "ILLIT"
-        },
-        {
-            "rank": 5,
-            "title": "告白",
-            "artist": "Ayumu Imazu"
-        },
-        {
-            "rank": 6,
-            "title": "しわあわせ",
-            "artist": "Vaundy"
-        },
-        {
-            "rank": 7,
-            "title": "好きすぎて滅!",
-            "artist": "M!LK"
-        },
-        {
-            "rank": 8,
-            "title": "ライラック",
-            "artist": "Mrs. GREEN APPLE"
-        },
-        {
-            "rank": 9,
-            "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
-            "artist": "YAO"
-        },
-        {
-            "rank": 10,
-            "title": "Brand New",
-            "artist": "Mrs. GREEN APPLE"
-        },
-        {
-            "rank": 11,
-            "title": "ヒロイン",
-            "artist": "back number"
-        },
-        {
-            "rank": 12,
-            "title": "爆裂愛してる",
-            "artist": "M!LK"
-        },
-        {
-            "rank": 13,
-            "title": "花束",
-            "artist": "back number"
-        },
-        {
-            "rank": 14,
-            "title": "クリスマスソング",
-            "artist": "back number"
-        },
-        {
-            "rank": 15,
-            "title": "IRIS OUT",
-            "artist": "米津玄師"
-        },
-        {
             "rank": 16,
-            "title": "ハッピーエンド",
-            "artist": "back number"
+            "title": "하지하지마",
+            "artist": "GOT7"
         },
         {
             "rank": 17,
-            "title": "ザッツ!超常",
-            "artist": "M!LK"
+            "title": "OK OK OK (feat. ZICO)",
+            "artist": "식케이 & 릴 모쉬핏"
         },
         {
             "rank": 18,
-            "title": "ブルーアンバー",
-            "artist": "back number"
+            "title": "Heavy Serenade",
+            "artist": "NMIXX"
         },
         {
             "rank": 19,
-            "title": "HAPPY BIRTHDAY",
-            "artist": "back number"
+            "title": "삐그덕 (feat. 아이유)",
+            "artist": "Crush"
         },
         {
             "rank": 20,
-            "title": "高嶺の花子さん",
-            "artist": "back number"
+            "title": "Ling Ling",
+            "artist": "검정치마"
         }
-    ]
+    ],
+    "jpop": []
 }
