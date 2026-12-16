@@ -1,6 +1,107 @@
 {
-    "last_updated": "2026-12-15 15:51:16",
-    "kpop": [],
+    "last_updated": "2026-12-16 09:39:20",
+    "kpop": [
+        {
+            "rank": 1,
+            "title": "Love Options",
+            "artist": "베스티"
+        },
+        {
+            "rank": 2,
+            "title": "Love is Blind",
+            "artist": "코드 쿤스트 & 정국"
+        },
+        {
+            "rank": 3,
+            "title": "체포하겠어",
+            "artist": "아일릿"
+        },
+        {
+            "rank": 4,
+            "title": "NEON",
+            "artist": "A2O & A2O LITE"
+        },
+        {
+            "rank": 5,
+            "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
+            "artist": "식케이 & 릴 모쉬핏"
+        },
+        {
+            "rank": 6,
+            "title": "KISS N TELL",
+            "artist": "aespa"
+        },
+        {
+            "rank": 7,
+            "title": "With",
+            "artist": "리센느"
+        },
+        {
+            "rank": 8,
+            "title": "꿈꾸던 어른이 되었나요?",
+            "artist": "머무르"
+        },
+        {
+            "rank": 9,
+            "title": "REDRED",
+            "artist": "코르티스"
+        },
+        {
+            "rank": 10,
+            "title": "RUDE!",
+            "artist": "Hearts2Hearts"
+        },
+        {
+            "rank": 11,
+            "title": "백화요란 (Inside Out)",
+            "artist": "리센느"
+        },
+        {
+            "rank": 12,
+            "title": "LOVE ATTACK",
+            "artist": "리센느"
+        },
+        {
+            "rank": 13,
+            "title": "Prankstar",
+            "artist": "코드 쿤스트 & DPR IAN"
+        },
+        {
+            "rank": 14,
+            "title": "Heavy Serenade",
+            "artist": "NMIXX"
+        },
+        {
+            "rank": 15,
+            "title": "사랑한 만큼",
+            "artist": "팀"
+        },
+        {
+            "rank": 16,
+            "title": "하지하지마",
+            "artist": "GOT7"
+        },
+        {
+            "rank": 17,
+            "title": "It's Me",
+            "artist": "아일릿"
+        },
+        {
+            "rank": 18,
+            "title": "OK OK OK (feat. ZICO)",
+            "artist": "식케이 & 릴 모쉬핏"
+        },
+        {
+            "rank": 19,
+            "title": "Ling Ling",
+            "artist": "검정치마"
+        },
+        {
+            "rank": 20,
+            "title": "외사랑 (feat. 최유리)",
+            "artist": "진영"
+        }
+    ],
     "jpop": [
         {
             "rank": 1,
@@ -49,13 +150,13 @@
         },
         {
             "rank": 10,
-            "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
-            "artist": "YAO"
+            "title": "クリスマスソング",
+            "artist": "back number"
         },
         {
             "rank": 11,
-            "title": "クリスマスソング",
-            "artist": "back number"
+            "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
+            "artist": "YAO"
         },
         {
             "rank": 12,
@@ -74,13 +175,13 @@
         },
         {
             "rank": 15,
-            "title": "IRIS OUT",
-            "artist": "米津玄師"
+            "title": "ハッピーエンド",
+            "artist": "back number"
         },
         {
             "rank": 16,
-            "title": "ハッピーエンド",
-            "artist": "back number"
+            "title": "IRIS OUT",
+            "artist": "米津玄師"
         },
         {
             "rank": 17,
