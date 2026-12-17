@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-16 09:39:20",
+    "last_updated": "2026-12-17 01:57:48",
     "kpop": [
         {
             "rank": 1,
@@ -53,28 +53,28 @@
         },
         {
             "rank": 11,
+            "title": "사랑한 만큼",
+            "artist": "팀"
+        },
+        {
+            "rank": 12,
             "title": "백화요란 (Inside Out)",
             "artist": "리센느"
         },
         {
-            "rank": 12,
-            "title": "LOVE ATTACK",
-            "artist": "리센느"
-        },
-        {
             "rank": 13,
-            "title": "Prankstar",
-            "artist": "코드 쿤스트 & DPR IAN"
-        },
-        {
-            "rank": 14,
             "title": "Heavy Serenade",
             "artist": "NMIXX"
         },
         {
+            "rank": 14,
+            "title": "LOVE ATTACK",
+            "artist": "리센느"
+        },
+        {
             "rank": 15,
-            "title": "사랑한 만큼",
-            "artist": "팀"
+            "title": "Prankstar",
+            "artist": "코드 쿤스트 & DPR IAN"
         },
         {
             "rank": 16,
@@ -88,18 +88,18 @@
         },
         {
             "rank": 18,
-            "title": "OK OK OK (feat. ZICO)",
-            "artist": "식케이 & 릴 모쉬핏"
-        },
-        {
-            "rank": 19,
             "title": "Ling Ling",
             "artist": "검정치마"
         },
         {
+            "rank": 19,
+            "title": "OK OK OK (feat. ZICO)",
+            "artist": "식케이 & 릴 모쉬핏"
+        },
+        {
             "rank": 20,
-            "title": "외사랑 (feat. 최유리)",
-            "artist": "진영"
+            "title": "사랑은 왜 해",
+            "artist": "최정철"
         }
     ],
     "jpop": [
@@ -140,8 +140,8 @@
         },
         {
             "rank": 8,
-            "title": "ライラック",
-            "artist": "Mrs. GREEN APPLE"
+            "title": "クリスマスソング",
+            "artist": "back number"
         },
         {
             "rank": 9,
@@ -150,33 +150,33 @@
         },
         {
             "rank": 10,
-            "title": "クリスマスソング",
-            "artist": "back number"
-        },
-        {
-            "rank": 11,
-            "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
-            "artist": "YAO"
-        },
-        {
-            "rank": 12,
-            "title": "Brand New",
+            "title": "ライラック",
             "artist": "Mrs. GREEN APPLE"
         },
         {
-            "rank": 13,
+            "rank": 11,
             "title": "花束",
             "artist": "back number"
         },
         {
+            "rank": 12,
+            "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
+            "artist": "YAO"
+        },
+        {
+            "rank": 13,
+            "title": "Brand New",
+            "artist": "Mrs. GREEN APPLE"
+        },
+        {
             "rank": 14,
-            "title": "爆裂愛してる",
-            "artist": "M!LK"
+            "title": "ハッピーエンド",
+            "artist": "back number"
         },
         {
             "rank": 15,
-            "title": "ハッピーエンド",
-            "artist": "back number"
+            "title": "爆裂愛してる",
+            "artist": "M!LK"
         },
         {
             "rank": 16,
@@ -185,13 +185,13 @@
         },
         {
             "rank": 17,
-            "title": "ザッツ!超常",
-            "artist": "M!LK"
+            "title": "HAPPY BIRTHDAY",
+            "artist": "back number"
         },
         {
             "rank": 18,
-            "title": "HAPPY BIRTHDAY",
-            "artist": "back number"
+            "title": "ザッツ!超常",
+            "artist": "M!LK"
         },
         {
             "rank": 19,
