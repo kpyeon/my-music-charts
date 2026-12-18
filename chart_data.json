@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-17 01:57:48",
+    "last_updated": "2026-12-18 01:04:01",
     "kpop": [
         {
             "rank": 1,
@@ -23,23 +23,23 @@
         },
         {
             "rank": 5,
-            "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
-            "artist": "식케이 & 릴 모쉬핏"
-        },
-        {
-            "rank": 6,
             "title": "KISS N TELL",
             "artist": "aespa"
         },
         {
+            "rank": 6,
+            "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
+            "artist": "식케이 & 릴 모쉬핏"
+        },
+        {
             "rank": 7,
-            "title": "With",
-            "artist": "리센느"
+            "title": "꿈꾸던 어른이 되었나요?",
+            "artist": "머무르"
         },
         {
             "rank": 8,
-            "title": "꿈꾸던 어른이 되었나요?",
-            "artist": "머무르"
+            "title": "With",
+            "artist": "리센느"
         },
         {
             "rank": 9,
@@ -48,28 +48,28 @@
         },
         {
             "rank": 10,
-            "title": "RUDE!",
-            "artist": "Hearts2Hearts"
-        },
-        {
-            "rank": 11,
-            "title": "사랑한 만큼",
-            "artist": "팀"
-        },
-        {
-            "rank": 12,
-            "title": "백화요란 (Inside Out)",
-            "artist": "리센느"
-        },
-        {
-            "rank": 13,
             "title": "Heavy Serenade",
             "artist": "NMIXX"
         },
         {
-            "rank": 14,
-            "title": "LOVE ATTACK",
+            "rank": 11,
+            "title": "RUDE!",
+            "artist": "Hearts2Hearts"
+        },
+        {
+            "rank": 12,
+            "title": "사랑한 만큼",
+            "artist": "팀"
+        },
+        {
+            "rank": 13,
+            "title": "백화요란 (Inside Out)",
             "artist": "리센느"
+        },
+        {
+            "rank": 14,
+            "title": "Ling Ling",
+            "artist": "검정치마"
         },
         {
             "rank": 15,
@@ -78,28 +78,28 @@
         },
         {
             "rank": 16,
+            "title": "LOVE ATTACK",
+            "artist": "리센느"
+        },
+        {
+            "rank": 17,
             "title": "하지하지마",
             "artist": "GOT7"
         },
         {
-            "rank": 17,
+            "rank": 18,
             "title": "It's Me",
             "artist": "아일릿"
         },
         {
-            "rank": 18,
-            "title": "Ling Ling",
-            "artist": "검정치마"
-        },
-        {
             "rank": 19,
-            "title": "OK OK OK (feat. ZICO)",
-            "artist": "식케이 & 릴 모쉬핏"
+            "title": "사랑은 왜 해",
+            "artist": "최정철"
         },
         {
             "rank": 20,
-            "title": "사랑은 왜 해",
-            "artist": "최정철"
+            "title": "Angel Bite",
+            "artist": "투모로우바이투게더"
         }
     ],
     "jpop": [
@@ -135,13 +135,13 @@
         },
         {
             "rank": 7,
-            "title": "好きすぎて滅!",
-            "artist": "M!LK"
+            "title": "クリスマスソング",
+            "artist": "back number"
         },
         {
             "rank": 8,
-            "title": "クリスマスソング",
-            "artist": "back number"
+            "title": "好きすぎて滅!",
+            "artist": "M!LK"
         },
         {
             "rank": 9,
@@ -165,33 +165,33 @@
         },
         {
             "rank": 13,
-            "title": "Brand New",
-            "artist": "Mrs. GREEN APPLE"
-        },
-        {
-            "rank": 14,
             "title": "ハッピーエンド",
             "artist": "back number"
         },
         {
-            "rank": 15,
-            "title": "爆裂愛してる",
-            "artist": "M!LK"
+            "rank": 14,
+            "title": "Brand New",
+            "artist": "Mrs. GREEN APPLE"
         },
         {
-            "rank": 16,
+            "rank": 15,
             "title": "IRIS OUT",
             "artist": "米津玄師"
         },
         {
+            "rank": 16,
+            "title": "爆裂愛してる",
+            "artist": "M!LK"
+        },
+        {
             "rank": 17,
-            "title": "HAPPY BIRTHDAY",
-            "artist": "back number"
+            "title": "Love Options",
+            "artist": "BESTie"
         },
         {
             "rank": 18,
-            "title": "ザッツ!超常",
-            "artist": "M!LK"
+            "title": "HAPPY BIRTHDAY",
+            "artist": "back number"
         },
         {
             "rank": 19,
@@ -200,8 +200,8 @@
         },
         {
             "rank": 20,
-            "title": "高嶺の花子さん",
-            "artist": "back number"
+            "title": "ザッツ!超常",
+            "artist": "M!LK"
         }
     ]
 }
