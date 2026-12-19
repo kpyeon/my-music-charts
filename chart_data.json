@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-18 01:04:01",
+    "last_updated": "2026-12-19 00:57:10",
     "kpop": [
         {
             "rank": 1,
@@ -28,18 +28,18 @@
         },
         {
             "rank": 6,
-            "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
-            "artist": "식케이 & 릴 모쉬핏"
-        },
-        {
-            "rank": 7,
             "title": "꿈꾸던 어른이 되었나요?",
             "artist": "머무르"
         },
         {
-            "rank": 8,
+            "rank": 7,
             "title": "With",
             "artist": "리센느"
+        },
+        {
+            "rank": 8,
+            "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
+            "artist": "식케이 & 릴 모쉬핏"
         },
         {
             "rank": 9,
@@ -53,8 +53,8 @@
         },
         {
             "rank": 11,
-            "title": "RUDE!",
-            "artist": "Hearts2Hearts"
+            "title": "Ling Ling",
+            "artist": "검정치마"
         },
         {
             "rank": 12,
@@ -63,13 +63,13 @@
         },
         {
             "rank": 13,
-            "title": "백화요란 (Inside Out)",
-            "artist": "리센느"
+            "title": "RUDE!",
+            "artist": "Hearts2Hearts"
         },
         {
             "rank": 14,
-            "title": "Ling Ling",
-            "artist": "검정치마"
+            "title": "백화요란 (Inside Out)",
+            "artist": "리센느"
         },
         {
             "rank": 15,
@@ -83,13 +83,13 @@
         },
         {
             "rank": 17,
-            "title": "하지하지마",
-            "artist": "GOT7"
+            "title": "It's Me",
+            "artist": "아일릿"
         },
         {
             "rank": 18,
-            "title": "It's Me",
-            "artist": "아일릿"
+            "title": "하지하지마",
+            "artist": "GOT7"
         },
         {
             "rank": 19,
@@ -98,8 +98,8 @@
         },
         {
             "rank": 20,
-            "title": "Angel Bite",
-            "artist": "투모로우바이투게더"
+            "title": "삐그덕 (feat. 아이유)",
+            "artist": "Crush"
         }
     ],
     "jpop": [
@@ -130,13 +130,13 @@
         },
         {
             "rank": 6,
-            "title": "告白",
-            "artist": "Ayumu Imazu"
+            "title": "クリスマスソング",
+            "artist": "back number"
         },
         {
             "rank": 7,
-            "title": "クリスマスソング",
-            "artist": "back number"
+            "title": "告白",
+            "artist": "Ayumu Imazu"
         },
         {
             "rank": 8,
@@ -165,13 +165,13 @@
         },
         {
             "rank": 13,
-            "title": "ハッピーエンド",
-            "artist": "back number"
+            "title": "Brand New",
+            "artist": "Mrs. GREEN APPLE"
         },
         {
             "rank": 14,
-            "title": "Brand New",
-            "artist": "Mrs. GREEN APPLE"
+            "title": "ハッピーエンド",
+            "artist": "back number"
         },
         {
             "rank": 15,
@@ -180,28 +180,28 @@
         },
         {
             "rank": 16,
-            "title": "爆裂愛してる",
-            "artist": "M!LK"
-        },
-        {
-            "rank": 17,
             "title": "Love Options",
             "artist": "BESTie"
         },
         {
+            "rank": 17,
+            "title": "春が灯り - When Spring Glows",
+            "artist": "米津玄師"
+        },
+        {
             "rank": 18,
+            "title": "爆裂愛してる",
+            "artist": "M!LK"
+        },
+        {
+            "rank": 19,
             "title": "HAPPY BIRTHDAY",
             "artist": "back number"
         },
         {
-            "rank": 19,
+            "rank": 20,
             "title": "ブルーアンバー",
             "artist": "back number"
-        },
-        {
-            "rank": 20,
-            "title": "ザッツ!超常",
-            "artist": "M!LK"
         }
     ]
 }
