@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-20 00:14:50",
+    "last_updated": "2026-12-21 00:50:05",
     "kpop": [
         {
             "rank": 1,
@@ -8,13 +8,13 @@
         },
         {
             "rank": 2,
-            "title": "체포하겠어",
-            "artist": "아일릿"
+            "title": "Love is Blind",
+            "artist": "코드 쿤스트 & 정국"
         },
         {
             "rank": 3,
-            "title": "Love is Blind",
-            "artist": "코드 쿤스트 & 정국"
+            "title": "체포하겠어",
+            "artist": "아일릿"
         },
         {
             "rank": 4,
@@ -33,68 +33,68 @@
         },
         {
             "rank": 7,
-            "title": "With",
-            "artist": "리센느"
-        },
-        {
-            "rank": 8,
             "title": "Ling Ling",
             "artist": "검정치마"
         },
         {
+            "rank": 8,
+            "title": "With",
+            "artist": "리센느"
+        },
+        {
             "rank": 9,
-            "title": "REDRED",
-            "artist": "코르티스"
-        },
-        {
-            "rank": 10,
-            "title": "Heavy Serenade",
-            "artist": "NMIXX"
-        },
-        {
-            "rank": 11,
             "title": "사랑한 만큼",
             "artist": "팀"
         },
         {
-            "rank": 12,
-            "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
-            "artist": "식케이 & 릴 모쉬핏"
+            "rank": 10,
+            "title": "REDRED",
+            "artist": "코르티스"
         },
         {
-            "rank": 13,
+            "rank": 11,
+            "title": "Heavy Serenade",
+            "artist": "NMIXX"
+        },
+        {
+            "rank": 12,
             "title": "RUDE!",
             "artist": "Hearts2Hearts"
         },
         {
+            "rank": 13,
+            "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
+            "artist": "식케이 & 릴 모쉬핏"
+        },
+        {
             "rank": 14,
-            "title": "백화요란 (Inside Out)",
-            "artist": "리센느"
-        },
-        {
-            "rank": 15,
-            "title": "LOVE ATTACK",
-            "artist": "리센느"
-        },
-        {
-            "rank": 16,
             "title": "All I Want for Christmas Is You",
             "artist": "Mariah Carey"
         },
         {
+            "rank": 15,
+            "title": "한시 오분 (1:05)",
+            "artist": "검정치마"
+        },
+        {
+            "rank": 16,
+            "title": "백화요란 (Inside Out)",
+            "artist": "리센느"
+        },
+        {
             "rank": 17,
+            "title": "LOVE ATTACK",
+            "artist": "리센느"
+        },
+        {
+            "rank": 18,
             "title": "It's Me",
             "artist": "아일릿"
         },
         {
-            "rank": 18,
+            "rank": 19,
             "title": "Prankstar",
             "artist": "코드 쿤스트 & DPR IAN"
-        },
-        {
-            "rank": 19,
-            "title": "하지하지마",
-            "artist": "GOT7"
         },
         {
             "rank": 20,
@@ -125,13 +125,13 @@
         },
         {
             "rank": 5,
-            "title": "しわあわせ",
-            "artist": "Vaundy"
+            "title": "クリスマスソング",
+            "artist": "back number"
         },
         {
             "rank": 6,
-            "title": "クリスマスソング",
-            "artist": "back number"
+            "title": "しわあわせ",
+            "artist": "Vaundy"
         },
         {
             "rank": 7,
@@ -140,18 +140,18 @@
         },
         {
             "rank": 8,
+            "title": "ヒロイン",
+            "artist": "back number"
+        },
+        {
+            "rank": 9,
             "title": "告白",
             "artist": "Ayumu Imazu"
         },
         {
-            "rank": 9,
+            "rank": 10,
             "title": "ライラック",
             "artist": "Mrs. GREEN APPLE"
-        },
-        {
-            "rank": 10,
-            "title": "ヒロイン",
-            "artist": "back number"
         },
         {
             "rank": 11,
@@ -165,43 +165,43 @@
         },
         {
             "rank": 13,
-            "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
-            "artist": "YAO"
-        },
-        {
-            "rank": 14,
-            "title": "IRIS OUT",
-            "artist": "米津玄師"
-        },
-        {
-            "rank": 15,
             "title": "ハッピーエンド",
             "artist": "back number"
         },
         {
-            "rank": 16,
-            "title": "春が灯り - When Spring Glows",
+            "rank": 14,
+            "title": "All I Want for Christmas Is You",
+            "artist": "マライア・キャリー"
+        },
+        {
+            "rank": 15,
+            "title": "IRIS OUT",
             "artist": "米津玄師"
         },
         {
-            "rank": 17,
-            "title": "爆裂愛してる",
-            "artist": "M!LK"
+            "rank": 16,
+            "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
+            "artist": "YAO"
         },
         {
-            "rank": 18,
+            "rank": 17,
             "title": "Love Options",
             "artist": "BESTie"
         },
         {
+            "rank": 18,
+            "title": "爆裂愛してる",
+            "artist": "M!LK"
+        },
+        {
             "rank": 19,
-            "title": "HAPPY BIRTHDAY",
-            "artist": "back number"
+            "title": "春が灯り - When Spring Glows",
+            "artist": "米津玄師"
         },
         {
             "rank": 20,
-            "title": "All I Want for Christmas Is You",
-            "artist": "マライア・キャリー"
+            "title": "HAPPY BIRTHDAY",
+            "artist": "back number"
         }
     ]
 }
