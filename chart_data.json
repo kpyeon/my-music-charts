@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-23 01:51:07",
+    "last_updated": "2026-12-24 02:01:35",
     "kpop": [
         {
             "rank": 1,
@@ -8,13 +8,13 @@
         },
         {
             "rank": 2,
-            "title": "Love is Blind",
-            "artist": "코드 쿤스트 & 정국"
+            "title": "체포하겠어",
+            "artist": "아일릿"
         },
         {
             "rank": 3,
-            "title": "체포하겠어",
-            "artist": "아일릿"
+            "title": "Love is Blind",
+            "artist": "코드 쿤스트 & 정국"
         },
         {
             "rank": 4,
@@ -38,23 +38,23 @@
         },
         {
             "rank": 8,
-            "title": "With",
-            "artist": "리센느"
-        },
-        {
-            "rank": 9,
             "title": "사랑한 만큼",
             "artist": "팀"
         },
         {
+            "rank": 9,
+            "title": "With",
+            "artist": "리센느"
+        },
+        {
             "rank": 10,
-            "title": "Heavy Serenade",
-            "artist": "NMIXX"
+            "title": "REDRED",
+            "artist": "코르티스"
         },
         {
             "rank": 11,
-            "title": "REDRED",
-            "artist": "코르티스"
+            "title": "Heavy Serenade",
+            "artist": "NMIXX"
         },
         {
             "rank": 12,
@@ -73,8 +73,8 @@
         },
         {
             "rank": 15,
-            "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
-            "artist": "식케이 & 릴 모쉬핏"
+            "title": "LOVE ATTACK",
+            "artist": "리센느"
         },
         {
             "rank": 16,
@@ -88,18 +88,18 @@
         },
         {
             "rank": 18,
+            "title": "Last Christmas (Single Version)",
+            "artist": "Wham!"
+        },
+        {
+            "rank": 19,
             "title": "Prankstar",
             "artist": "코드 쿤스트 & DPR IAN"
         },
         {
-            "rank": 19,
+            "rank": 20,
             "title": "It's Me",
             "artist": "아일릿"
-        },
-        {
-            "rank": 20,
-            "title": "LOVE ATTACK",
-            "artist": "리센느"
         }
     ],
     "jpop": [
@@ -145,48 +145,48 @@
         },
         {
             "rank": 9,
-            "title": "告白",
-            "artist": "Ayumu Imazu"
-        },
-        {
-            "rank": 10,
             "title": "Love Options",
             "artist": "BESTie"
         },
         {
+            "rank": 10,
+            "title": "告白",
+            "artist": "Ayumu Imazu"
+        },
+        {
             "rank": 11,
-            "title": "花束",
-            "artist": "back number"
-        },
-        {
-            "rank": 12,
-            "title": "ライラック",
-            "artist": "Mrs. GREEN APPLE"
-        },
-        {
-            "rank": 13,
-            "title": "ハッピーエンド",
-            "artist": "back number"
-        },
-        {
-            "rank": 14,
-            "title": "Brand New",
-            "artist": "Mrs. GREEN APPLE"
-        },
-        {
-            "rank": 15,
-            "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
-            "artist": "YAO"
-        },
-        {
-            "rank": 16,
             "title": "All I Want for Christmas Is You",
             "artist": "マライア・キャリー"
         },
         {
+            "rank": 12,
+            "title": "花束",
+            "artist": "back number"
+        },
+        {
+            "rank": 13,
+            "title": "ライラック",
+            "artist": "Mrs. GREEN APPLE"
+        },
+        {
+            "rank": 14,
+            "title": "ハッピーエンド",
+            "artist": "back number"
+        },
+        {
+            "rank": 15,
+            "title": "クリスマス・イブ",
+            "artist": "山下達郎"
+        },
+        {
+            "rank": 16,
+            "title": "Brand New",
+            "artist": "Mrs. GREEN APPLE"
+        },
+        {
             "rank": 17,
-            "title": "IRIS OUT",
-            "artist": "米津玄師"
+            "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
+            "artist": "YAO"
         },
         {
             "rank": 18,
@@ -195,13 +195,13 @@
         },
         {
             "rank": 19,
-            "title": "HAPPY BIRTHDAY",
-            "artist": "back number"
+            "title": "IRIS OUT",
+            "artist": "米津玄師"
         },
         {
             "rank": 20,
-            "title": "春が灯り - When Spring Glows",
-            "artist": "米津玄師"
+            "title": "HAPPY BIRTHDAY",
+            "artist": "back number"
         }
     ]
 }
