@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-24 02:01:35",
+    "last_updated": "2026-12-25 01:58:07",
     "kpop": [
         {
             "rank": 1,
@@ -13,195 +13,195 @@
         },
         {
             "rank": 3,
-            "title": "Love is Blind",
-            "artist": "코드 쿤스트 & 정국"
-        },
-        {
-            "rank": 4,
-            "title": "NEON",
-            "artist": "A2O & A2O LITE"
-        },
-        {
-            "rank": 5,
-            "title": "KISS N TELL",
-            "artist": "aespa"
-        },
-        {
-            "rank": 6,
-            "title": "Ling Ling",
-            "artist": "검정치마"
-        },
-        {
-            "rank": 7,
-            "title": "꿈꾸던 어른이 되었나요?",
-            "artist": "머무르"
-        },
-        {
-            "rank": 8,
-            "title": "사랑한 만큼",
-            "artist": "팀"
-        },
-        {
-            "rank": 9,
-            "title": "With",
-            "artist": "리센느"
-        },
-        {
-            "rank": 10,
-            "title": "REDRED",
-            "artist": "코르티스"
-        },
-        {
-            "rank": 11,
-            "title": "Heavy Serenade",
-            "artist": "NMIXX"
-        },
-        {
-            "rank": 12,
             "title": "All I Want for Christmas Is You",
             "artist": "Mariah Carey"
         },
         {
-            "rank": 13,
-            "title": "RUDE!",
-            "artist": "Hearts2Hearts"
+            "rank": 4,
+            "title": "Love is Blind",
+            "artist": "코드 쿤스트 & 정국"
         },
         {
-            "rank": 14,
-            "title": "한시 오분 (1:05)",
-            "artist": "검정치마"
+            "rank": 5,
+            "title": "NEON",
+            "artist": "A2O & A2O LITE"
         },
         {
-            "rank": 15,
-            "title": "LOVE ATTACK",
-            "artist": "리센느"
-        },
-        {
-            "rank": 16,
-            "title": "백화요란 (Inside Out)",
-            "artist": "리센느"
-        },
-        {
-            "rank": 17,
-            "title": "사랑은 왜 해",
-            "artist": "최정철"
-        },
-        {
-            "rank": 18,
+            "rank": 6,
             "title": "Last Christmas (Single Version)",
             "artist": "Wham!"
         },
         {
+            "rank": 7,
+            "title": "KISS N TELL",
+            "artist": "aespa"
+        },
+        {
+            "rank": 8,
+            "title": "Underneath the Tree",
+            "artist": "Kelly Clarkson"
+        },
+        {
+            "rank": 9,
+            "title": "꿈꾸던 어른이 되었나요?",
+            "artist": "머무르"
+        },
+        {
+            "rank": 10,
+            "title": "Ling Ling",
+            "artist": "검정치마"
+        },
+        {
+            "rank": 11,
+            "title": "사랑한 만큼",
+            "artist": "팀"
+        },
+        {
+            "rank": 12,
+            "title": "With",
+            "artist": "리센느"
+        },
+        {
+            "rank": 13,
+            "title": "It's Beginning To Look a Lot Like Christmas",
+            "artist": "Michael Bublé"
+        },
+        {
+            "rank": 14,
+            "title": "Jingle Bell Rock",
+            "artist": "Bobby Helms"
+        },
+        {
+            "rank": 15,
+            "title": "Santa Tell Me",
+            "artist": "Ariana Grande"
+        },
+        {
+            "rank": 16,
+            "title": "REDRED",
+            "artist": "코르티스"
+        },
+        {
+            "rank": 17,
+            "title": "Heavy Serenade",
+            "artist": "NMIXX"
+        },
+        {
+            "rank": 18,
+            "title": "RUDE!",
+            "artist": "Hearts2Hearts"
+        },
+        {
             "rank": 19,
-            "title": "Prankstar",
-            "artist": "코드 쿤스트 & DPR IAN"
+            "title": "첫 눈",
+            "artist": "EXO"
         },
         {
             "rank": 20,
-            "title": "It's Me",
-            "artist": "아일릿"
+            "title": "LOVE ATTACK",
+            "artist": "리센느"
         }
     ],
     "jpop": [
         {
             "rank": 1,
-            "title": "Yes! 東京 (feat. SUPER★DRAGON, Sakurashimeji, ONE N' ONLY, BUDDiiS, ICEx & Lienel)",
-            "artist": "EBiDAN (恵比寿学園男子部), 超特急, M!LK & 原因は自分にある。"
-        },
-        {
-            "rank": 2,
-            "title": "結び",
-            "artist": "Ayumu Imazu"
-        },
-        {
-            "rank": 3,
-            "title": "クリスマスソング",
-            "artist": "back number"
-        },
-        {
-            "rank": 4,
-            "title": "You’re Under Arrest",
-            "artist": "ILLIT"
-        },
-        {
-            "rank": 5,
-            "title": "It's Me",
-            "artist": "ILLIT"
-        },
-        {
-            "rank": 6,
-            "title": "しわあわせ",
-            "artist": "Vaundy"
-        },
-        {
-            "rank": 7,
-            "title": "ヒロイン",
-            "artist": "back number"
-        },
-        {
-            "rank": 8,
-            "title": "好きすぎて滅!",
-            "artist": "M!LK"
-        },
-        {
-            "rank": 9,
-            "title": "Love Options",
-            "artist": "BESTie"
-        },
-        {
-            "rank": 10,
-            "title": "告白",
-            "artist": "Ayumu Imazu"
-        },
-        {
-            "rank": 11,
             "title": "All I Want for Christmas Is You",
             "artist": "マライア・キャリー"
         },
         {
-            "rank": 12,
-            "title": "花束",
+            "rank": 2,
+            "title": "クリスマスソング",
             "artist": "back number"
         },
         {
-            "rank": 13,
-            "title": "ライラック",
-            "artist": "Mrs. GREEN APPLE"
+            "rank": 3,
+            "title": "Yes! 東京 (feat. SUPER★DRAGON, Sakurashimeji, ONE N' ONLY, BUDDiiS, ICEx & Lienel)",
+            "artist": "EBiDAN (恵比寿学園男子部), 超特急, M!LK & 原因は自分にある。"
         },
         {
-            "rank": 14,
-            "title": "ハッピーエンド",
-            "artist": "back number"
-        },
-        {
-            "rank": 15,
+            "rank": 4,
             "title": "クリスマス・イブ",
             "artist": "山下達郎"
         },
         {
-            "rank": 16,
-            "title": "Brand New",
-            "artist": "Mrs. GREEN APPLE"
+            "rank": 5,
+            "title": "結び",
+            "artist": "Ayumu Imazu"
         },
         {
-            "rank": 17,
-            "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
-            "artist": "YAO"
+            "rank": 6,
+            "title": "ヒロイン",
+            "artist": "back number"
         },
         {
-            "rank": 18,
-            "title": "爆裂愛してる",
+            "rank": 7,
+            "title": "You’re Under Arrest",
+            "artist": "ILLIT"
+        },
+        {
+            "rank": 8,
+            "title": "It's Me",
+            "artist": "ILLIT"
+        },
+        {
+            "rank": 9,
+            "title": "メリクリ",
+            "artist": "BoA"
+        },
+        {
+            "rank": 10,
+            "title": "しわあわせ",
+            "artist": "Vaundy"
+        },
+        {
+            "rank": 11,
+            "title": "告白",
+            "artist": "Ayumu Imazu"
+        },
+        {
+            "rank": 12,
+            "title": "好きすぎて滅!",
             "artist": "M!LK"
         },
         {
+            "rank": 13,
+            "title": "Love Options",
+            "artist": "BESTie"
+        },
+        {
+            "rank": 14,
+            "title": "花束",
+            "artist": "back number"
+        },
+        {
+            "rank": 15,
+            "title": "ジングル・ベル・ロック",
+            "artist": "Bobby Helms"
+        },
+        {
+            "rank": 16,
+            "title": "白い恋人達",
+            "artist": "桑田佳祐"
+        },
+        {
+            "rank": 17,
+            "title": "ライラック",
+            "artist": "Mrs. GREEN APPLE"
+        },
+        {
+            "rank": 18,
+            "title": "ハッピーエンド",
+            "artist": "back number"
+        },
+        {
             "rank": 19,
-            "title": "IRIS OUT",
-            "artist": "米津玄師"
+            "title": "silent",
+            "artist": "SEKAI NO OWARI"
         },
         {
             "rank": 20,
-            "title": "HAPPY BIRTHDAY",
-            "artist": "back number"
+            "title": "Santa Tell Me",
+            "artist": "アリアナ・グランデ"
         }
     ]
 }
