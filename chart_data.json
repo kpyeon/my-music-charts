@@ -1,117 +1,117 @@
 {
-    "last_updated": "2026-12-25 01:58:07",
+    "last_updated": "2026-12-26 01:54:31",
     "kpop": [
         {
             "rank": 1,
-            "title": "Love Options",
-            "artist": "베스티"
-        },
-        {
-            "rank": 2,
-            "title": "체포하겠어",
-            "artist": "아일릿"
-        },
-        {
-            "rank": 3,
             "title": "All I Want for Christmas Is You",
             "artist": "Mariah Carey"
         },
         {
-            "rank": 4,
-            "title": "Love is Blind",
-            "artist": "코드 쿤스트 & 정국"
-        },
-        {
-            "rank": 5,
-            "title": "NEON",
-            "artist": "A2O & A2O LITE"
-        },
-        {
-            "rank": 6,
+            "rank": 2,
             "title": "Last Christmas (Single Version)",
             "artist": "Wham!"
         },
         {
-            "rank": 7,
-            "title": "KISS N TELL",
-            "artist": "aespa"
+            "rank": 3,
+            "title": "Love Options",
+            "artist": "베스티"
         },
         {
-            "rank": 8,
+            "rank": 4,
             "title": "Underneath the Tree",
             "artist": "Kelly Clarkson"
         },
         {
-            "rank": 9,
-            "title": "꿈꾸던 어른이 되었나요?",
-            "artist": "머무르"
+            "rank": 5,
+            "title": "체포하겠어",
+            "artist": "아일릿"
         },
         {
-            "rank": 10,
-            "title": "Ling Ling",
-            "artist": "검정치마"
-        },
-        {
-            "rank": 11,
-            "title": "사랑한 만큼",
-            "artist": "팀"
-        },
-        {
-            "rank": 12,
-            "title": "With",
-            "artist": "리센느"
-        },
-        {
-            "rank": 13,
-            "title": "It's Beginning To Look a Lot Like Christmas",
-            "artist": "Michael Bublé"
-        },
-        {
-            "rank": 14,
+            "rank": 6,
             "title": "Jingle Bell Rock",
             "artist": "Bobby Helms"
         },
         {
-            "rank": 15,
+            "rank": 7,
+            "title": "It's Beginning to Look a Lot like Christmas",
+            "artist": "Michael Bublé"
+        },
+        {
+            "rank": 8,
+            "title": "Love is Blind",
+            "artist": "코드 쿤스트 & 정국"
+        },
+        {
+            "rank": 9,
             "title": "Santa Tell Me",
             "artist": "Ariana Grande"
         },
         {
-            "rank": 16,
-            "title": "REDRED",
-            "artist": "코르티스"
+            "rank": 10,
+            "title": "NEON",
+            "artist": "A2O & A2O LITE"
         },
         {
-            "rank": 17,
-            "title": "Heavy Serenade",
-            "artist": "NMIXX"
+            "rank": 11,
+            "title": "KISS N TELL",
+            "artist": "aespa"
         },
         {
-            "rank": 18,
-            "title": "RUDE!",
-            "artist": "Hearts2Hearts"
-        },
-        {
-            "rank": 19,
+            "rank": 12,
             "title": "첫 눈",
             "artist": "EXO"
         },
         {
-            "rank": 20,
-            "title": "LOVE ATTACK",
+            "rank": 13,
+            "title": "Let It Snow! Let It Snow! Let It Snow!",
+            "artist": "Dean Martin"
+        },
+        {
+            "rank": 14,
+            "title": "사랑한 만큼",
+            "artist": "팀"
+        },
+        {
+            "rank": 15,
+            "title": "Snowman",
+            "artist": "Sia"
+        },
+        {
+            "rank": 16,
+            "title": "Ling Ling",
+            "artist": "검정치마"
+        },
+        {
+            "rank": 17,
+            "title": "꿈꾸던 어른이 되었나요?",
+            "artist": "머무르"
+        },
+        {
+            "rank": 18,
+            "title": "With",
             "artist": "리센느"
+        },
+        {
+            "rank": 19,
+            "title": "REDRED",
+            "artist": "코르티스"
+        },
+        {
+            "rank": 20,
+            "title": "Heavy Serenade",
+            "artist": "NMIXX"
         }
     ],
     "jpop": [
         {
             "rank": 1,
-            "title": "All I Want for Christmas Is You",
-            "artist": "マライア・キャリー"
+            "title": "クリスマスソング",
+            "artist": "back number"
         },
         {
             "rank": 2,
-            "title": "クリスマスソング",
-            "artist": "back number"
+            "title": "All I Want for Christmas Is You",
+            "artist": "マライア・キャリー"
         },
         {
             "rank": 3,
@@ -135,18 +135,18 @@
         },
         {
             "rank": 7,
+            "title": "メリクリ",
+            "artist": "BoA"
+        },
+        {
+            "rank": 8,
             "title": "You’re Under Arrest",
             "artist": "ILLIT"
         },
         {
-            "rank": 8,
+            "rank": 9,
             "title": "It's Me",
             "artist": "ILLIT"
-        },
-        {
-            "rank": 9,
-            "title": "メリクリ",
-            "artist": "BoA"
         },
         {
             "rank": 10,
@@ -155,53 +155,53 @@
         },
         {
             "rank": 11,
-            "title": "告白",
-            "artist": "Ayumu Imazu"
+            "title": "Santa Tell Me",
+            "artist": "アリアナ・グランデ"
         },
         {
             "rank": 12,
-            "title": "好きすぎて滅!",
-            "artist": "M!LK"
-        },
-        {
-            "rank": 13,
-            "title": "Love Options",
-            "artist": "BESTie"
-        },
-        {
-            "rank": 14,
-            "title": "花束",
-            "artist": "back number"
-        },
-        {
-            "rank": 15,
             "title": "ジングル・ベル・ロック",
             "artist": "Bobby Helms"
         },
         {
-            "rank": 16,
+            "rank": 13,
+            "title": "好きすぎて滅!",
+            "artist": "M!LK"
+        },
+        {
+            "rank": 14,
             "title": "白い恋人達",
             "artist": "桑田佳祐"
         },
         {
-            "rank": 17,
-            "title": "ライラック",
-            "artist": "Mrs. GREEN APPLE"
+            "rank": 15,
+            "title": "告白",
+            "artist": "Ayumu Imazu"
         },
         {
-            "rank": 18,
-            "title": "ハッピーエンド",
+            "rank": 16,
+            "title": "花束",
             "artist": "back number"
         },
         {
-            "rank": 19,
+            "rank": 17,
             "title": "silent",
             "artist": "SEKAI NO OWARI"
         },
         {
+            "rank": 18,
+            "title": "Love Options",
+            "artist": "BESTie"
+        },
+        {
+            "rank": 19,
+            "title": "ハッピーエンド",
+            "artist": "back number"
+        },
+        {
             "rank": 20,
-            "title": "Santa Tell Me",
-            "artist": "アリアナ・グランデ"
+            "title": "ライラック",
+            "artist": "Mrs. GREEN APPLE"
         }
     ]
 }
