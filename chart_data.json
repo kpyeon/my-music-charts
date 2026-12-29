@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-28 01:47:40",
+    "last_updated": "2026-12-29 04:03:42",
     "kpop": [
         {
             "rank": 1,
@@ -38,48 +38,48 @@
         },
         {
             "rank": 8,
-            "title": "All I Want for Christmas Is You",
-            "artist": "Mariah Carey"
-        },
-        {
-            "rank": 9,
             "title": "With",
             "artist": "리센느"
         },
         {
-            "rank": 10,
+            "rank": 9,
             "title": "꿈꾸던 어른이 되었나요?",
             "artist": "머무르"
         },
         {
-            "rank": 11,
+            "rank": 10,
             "title": "REDRED",
             "artist": "코르티스"
         },
         {
-            "rank": 12,
-            "title": "Last Christmas (Single Version)",
-            "artist": "Wham!"
-        },
-        {
-            "rank": 13,
+            "rank": 11,
             "title": "Heavy Serenade",
             "artist": "NMIXX"
         },
         {
-            "rank": 14,
-            "title": "첫 눈",
-            "artist": "EXO"
-        },
-        {
-            "rank": 15,
+            "rank": 12,
             "title": "RUDE!",
             "artist": "Hearts2Hearts"
         },
         {
-            "rank": 16,
+            "rank": 13,
             "title": "사랑은 왜 해",
             "artist": "최정철"
+        },
+        {
+            "rank": 14,
+            "title": "한시 오분 (1:05)",
+            "artist": "검정치마"
+        },
+        {
+            "rank": 15,
+            "title": "The End Of The World (From “Avengers: Doomsday”)",
+            "artist": "SIENNA SPIRO"
+        },
+        {
+            "rank": 16,
+            "title": "LOVE ATTACK",
+            "artist": "리센느"
         },
         {
             "rank": 17,
@@ -88,18 +88,18 @@
         },
         {
             "rank": 18,
-            "title": "한시 오분 (1:05)",
-            "artist": "검정치마"
+            "title": "It's Me",
+            "artist": "아일릿"
         },
         {
             "rank": 19,
-            "title": "The End Of The World (From “Avengers: Doomsday”)",
-            "artist": "SIENNA SPIRO"
+            "title": "백화요란 (Inside Out)",
+            "artist": "리센느"
         },
         {
             "rank": 20,
-            "title": "LOVE ATTACK",
-            "artist": "리센느"
+            "title": "눈사람",
+            "artist": "정승환"
         }
     ],
     "jpop": [
@@ -130,72 +130,72 @@
         },
         {
             "rank": 6,
-            "title": "ヒロイン",
-            "artist": "back number"
-        },
-        {
-            "rank": 7,
             "title": "しわあわせ",
             "artist": "Vaundy"
         },
         {
-            "rank": 8,
-            "title": "クリスマスソング",
+            "rank": 7,
+            "title": "ヒロイン",
             "artist": "back number"
         },
         {
-            "rank": 9,
+            "rank": 8,
             "title": "ライラック",
             "artist": "Mrs. GREEN APPLE"
         },
         {
-            "rank": 10,
+            "rank": 9,
             "title": "花束",
             "artist": "back number"
         },
         {
-            "rank": 11,
+            "rank": 10,
             "title": "Brand New",
             "artist": "Mrs. GREEN APPLE"
         },
         {
-            "rank": 12,
+            "rank": 11,
             "title": "爆裂愛してる",
             "artist": "M!LK"
         },
         {
-            "rank": 13,
-            "title": "ハッピーエンド",
-            "artist": "back number"
-        },
-        {
-            "rank": 14,
-            "title": "Love Options",
-            "artist": "BESTie"
-        },
-        {
-            "rank": 15,
+            "rank": 12,
             "title": "IRIS OUT",
             "artist": "米津玄師"
         },
         {
-            "rank": 16,
-            "title": "告白",
-            "artist": "Ayumu Imazu"
+            "rank": 13,
+            "title": "Love Options",
+            "artist": "BESTie"
         },
         {
-            "rank": 17,
+            "rank": 14,
+            "title": "ハッピーエンド",
+            "artist": "back number"
+        },
+        {
+            "rank": 15,
+            "title": "クリスマスソング",
+            "artist": "back number"
+        },
+        {
+            "rank": 16,
             "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
             "artist": "YAO"
         },
         {
+            "rank": 17,
+            "title": "告白",
+            "artist": "Ayumu Imazu"
+        },
+        {
             "rank": 18,
-            "title": "HAPPY BIRTHDAY",
+            "title": "高嶺の花子さん",
             "artist": "back number"
         },
         {
             "rank": 19,
-            "title": "高嶺の花子さん",
+            "title": "HAPPY BIRTHDAY",
             "artist": "back number"
         },
         {
