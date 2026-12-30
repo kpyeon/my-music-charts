@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-29 04:03:42",
+    "last_updated": "2026-12-30 02:19:18",
     "kpop": [
         {
             "rank": 1,
@@ -73,33 +73,33 @@
         },
         {
             "rank": 15,
-            "title": "The End Of The World (From “Avengers: Doomsday”)",
-            "artist": "SIENNA SPIRO"
-        },
-        {
-            "rank": 16,
             "title": "LOVE ATTACK",
             "artist": "리센느"
         },
         {
-            "rank": 17,
-            "title": "눈이 오잖아(feat. 헤이즈)",
-            "artist": "이무진"
-        },
-        {
-            "rank": 18,
+            "rank": 16,
             "title": "It's Me",
             "artist": "아일릿"
         },
         {
-            "rank": 19,
+            "rank": 17,
+            "title": "The End Of The World (From “Avengers: Doomsday”)",
+            "artist": "SIENNA SPIRO"
+        },
+        {
+            "rank": 18,
             "title": "백화요란 (Inside Out)",
             "artist": "리센느"
         },
         {
+            "rank": 19,
+            "title": "눈이 오잖아(feat. 헤이즈)",
+            "artist": "이무진"
+        },
+        {
             "rank": 20,
-            "title": "눈사람",
-            "artist": "정승환"
+            "title": "Antifreeze",
+            "artist": "검정치마"
         }
     ],
     "jpop": [
@@ -120,13 +120,13 @@
         },
         {
             "rank": 4,
-            "title": "You’re Under Arrest",
-            "artist": "ILLIT"
+            "title": "好きすぎて滅!",
+            "artist": "M!LK"
         },
         {
             "rank": 5,
-            "title": "好きすぎて滅!",
-            "artist": "M!LK"
+            "title": "You’re Under Arrest",
+            "artist": "ILLIT"
         },
         {
             "rank": 6,
@@ -135,17 +135,17 @@
         },
         {
             "rank": 7,
-            "title": "ヒロイン",
-            "artist": "back number"
-        },
-        {
-            "rank": 8,
             "title": "ライラック",
             "artist": "Mrs. GREEN APPLE"
         },
         {
+            "rank": 8,
+            "title": "爆裂愛してる",
+            "artist": "M!LK"
+        },
+        {
             "rank": 9,
-            "title": "花束",
+            "title": "ヒロイン",
             "artist": "back number"
         },
         {
@@ -155,8 +155,8 @@
         },
         {
             "rank": 11,
-            "title": "爆裂愛してる",
-            "artist": "M!LK"
+            "title": "花束",
+            "artist": "back number"
         },
         {
             "rank": 12,
@@ -165,43 +165,43 @@
         },
         {
             "rank": 13,
-            "title": "Love Options",
-            "artist": "BESTie"
-        },
-        {
-            "rank": 14,
             "title": "ハッピーエンド",
             "artist": "back number"
         },
         {
-            "rank": 15,
-            "title": "クリスマスソング",
-            "artist": "back number"
+            "rank": 14,
+            "title": "Love Options",
+            "artist": "BESTie"
         },
         {
-            "rank": 16,
+            "rank": 15,
             "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
             "artist": "YAO"
         },
         {
-            "rank": 17,
-            "title": "告白",
-            "artist": "Ayumu Imazu"
-        },
-        {
-            "rank": 18,
+            "rank": 16,
             "title": "高嶺の花子さん",
             "artist": "back number"
         },
         {
-            "rank": 19,
+            "rank": 17,
             "title": "HAPPY BIRTHDAY",
             "artist": "back number"
         },
         {
-            "rank": 20,
+            "rank": 18,
             "title": "ブルーアンバー",
             "artist": "back number"
+        },
+        {
+            "rank": 19,
+            "title": "告白",
+            "artist": "Ayumu Imazu"
+        },
+        {
+            "rank": 20,
+            "title": "ザッツ!超常",
+            "artist": "M!LK"
         }
     ]
 }
