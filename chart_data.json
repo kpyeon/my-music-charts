@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-30 02:19:18",
+    "last_updated": "2026-12-31 02:00:33",
     "kpop": [
         {
             "rank": 1,
@@ -23,13 +23,13 @@
         },
         {
             "rank": 5,
-            "title": "KISS N TELL",
-            "artist": "aespa"
+            "title": "사랑한 만큼",
+            "artist": "팀"
         },
         {
             "rank": 6,
-            "title": "사랑한 만큼",
-            "artist": "팀"
+            "title": "KISS N TELL",
+            "artist": "aespa"
         },
         {
             "rank": 7,
@@ -38,13 +38,13 @@
         },
         {
             "rank": 8,
-            "title": "With",
-            "artist": "리센느"
+            "title": "꿈꾸던 어른이 되었나요?",
+            "artist": "머무르"
         },
         {
             "rank": 9,
-            "title": "꿈꾸던 어른이 되었나요?",
-            "artist": "머무르"
+            "title": "With",
+            "artist": "리센느"
         },
         {
             "rank": 10,
@@ -68,18 +68,18 @@
         },
         {
             "rank": 14,
-            "title": "한시 오분 (1:05)",
-            "artist": "검정치마"
-        },
-        {
-            "rank": 15,
             "title": "LOVE ATTACK",
             "artist": "리센느"
         },
         {
-            "rank": 16,
+            "rank": 15,
             "title": "It's Me",
             "artist": "아일릿"
+        },
+        {
+            "rank": 16,
+            "title": "한시 오분 (1:05)",
+            "artist": "검정치마"
         },
         {
             "rank": 17,
@@ -88,18 +88,18 @@
         },
         {
             "rank": 18,
-            "title": "백화요란 (Inside Out)",
-            "artist": "리센느"
+            "title": "별이 떨어지네",
+            "artist": "민희"
         },
         {
             "rank": 19,
-            "title": "눈이 오잖아(feat. 헤이즈)",
-            "artist": "이무진"
+            "title": "Antifreeze",
+            "artist": "검정치마"
         },
         {
             "rank": 20,
-            "title": "Antifreeze",
-            "artist": "검정치마"
+            "title": "백화요란 (Inside Out)",
+            "artist": "리센느"
         }
     ],
     "jpop": [
@@ -130,13 +130,13 @@
         },
         {
             "rank": 6,
-            "title": "しわあわせ",
-            "artist": "Vaundy"
+            "title": "Brand New",
+            "artist": "Mrs. GREEN APPLE"
         },
         {
             "rank": 7,
-            "title": "ライラック",
-            "artist": "Mrs. GREEN APPLE"
+            "title": "しわあわせ",
+            "artist": "Vaundy"
         },
         {
             "rank": 8,
@@ -145,13 +145,13 @@
         },
         {
             "rank": 9,
-            "title": "ヒロイン",
-            "artist": "back number"
+            "title": "ライラック",
+            "artist": "Mrs. GREEN APPLE"
         },
         {
             "rank": 10,
-            "title": "Brand New",
-            "artist": "Mrs. GREEN APPLE"
+            "title": "ヒロイン",
+            "artist": "back number"
         },
         {
             "rank": 11,
@@ -175,13 +175,13 @@
         },
         {
             "rank": 15,
-            "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
-            "artist": "YAO"
+            "title": "高嶺の花子さん",
+            "artist": "back number"
         },
         {
             "rank": 16,
-            "title": "高嶺の花子さん",
-            "artist": "back number"
+            "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
+            "artist": "YAO"
         },
         {
             "rank": 17,
@@ -200,8 +200,8 @@
         },
         {
             "rank": 20,
-            "title": "ザッツ!超常",
-            "artist": "M!LK"
+            "title": "lulu.",
+            "artist": "Mrs. GREEN APPLE"
         }
     ]
 }
