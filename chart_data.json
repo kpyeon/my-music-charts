@@ -1,5 +1,5 @@
 {
-    "last_updated": "2027-01-01 02:18:35",
+    "last_updated": "2027-01-02 02:18:54",
     "kpop": [
         {
             "rank": 1,
@@ -28,38 +28,38 @@
         },
         {
             "rank": 6,
+            "title": "Antifreeze",
+            "artist": "검정치마"
+        },
+        {
+            "rank": 7,
             "title": "Lucky Girl Syndrome",
             "artist": "아일릿"
         },
         {
-            "rank": 7,
+            "rank": 8,
             "title": "KISS N TELL",
             "artist": "aespa"
         },
         {
-            "rank": 8,
+            "rank": 9,
             "title": "꿈꾸던 어른이 되었나요?",
             "artist": "머무르"
         },
         {
-            "rank": 9,
+            "rank": 10,
             "title": "Ling Ling",
             "artist": "검정치마"
         },
         {
-            "rank": 10,
+            "rank": 11,
             "title": "REDRED",
             "artist": "코르티스"
         },
         {
-            "rank": 11,
+            "rank": 12,
             "title": "With",
             "artist": "리센느"
-        },
-        {
-            "rank": 12,
-            "title": "Antifreeze",
-            "artist": "검정치마"
         },
         {
             "rank": 13,
@@ -78,8 +78,8 @@
         },
         {
             "rank": 16,
-            "title": "BLACKHOLE",
-            "artist": "아이브"
+            "title": "한시 오분 (1:05)",
+            "artist": "검정치마"
         },
         {
             "rank": 17,
@@ -93,13 +93,13 @@
         },
         {
             "rank": 19,
-            "title": "한시 오분 (1:05)",
-            "artist": "검정치마"
+            "title": "별이 떨어지네",
+            "artist": "민희"
         },
         {
             "rank": 20,
-            "title": "별이 떨어지네",
-            "artist": "민희"
+            "title": "BLACKHOLE",
+            "artist": "아이브"
         }
     ],
     "jpop": [
@@ -115,13 +115,13 @@
         },
         {
             "rank": 3,
-            "title": "好きすぎて滅!",
-            "artist": "M!LK"
+            "title": "It's Me",
+            "artist": "ILLIT"
         },
         {
             "rank": 4,
-            "title": "It's Me",
-            "artist": "ILLIT"
+            "title": "好きすぎて滅!",
+            "artist": "M!LK"
         },
         {
             "rank": 5,
@@ -130,18 +130,18 @@
         },
         {
             "rank": 6,
-            "title": "You’re Under Arrest",
-            "artist": "ILLIT"
-        },
-        {
-            "rank": 7,
             "title": "爆裂愛してる",
             "artist": "M!LK"
         },
         {
-            "rank": 8,
+            "rank": 7,
             "title": "しわあわせ",
             "artist": "Vaundy"
+        },
+        {
+            "rank": 8,
+            "title": "You’re Under Arrest",
+            "artist": "ILLIT"
         },
         {
             "rank": 9,
@@ -150,12 +150,12 @@
         },
         {
             "rank": 10,
-            "title": "花束",
-            "artist": "back number"
+            "title": "AIZO",
+            "artist": "King Gnu"
         },
         {
             "rank": 11,
-            "title": "ヒロイン",
+            "title": "花束",
             "artist": "back number"
         },
         {
@@ -165,38 +165,38 @@
         },
         {
             "rank": 13,
-            "title": "ハッピーエンド",
+            "title": "ヒロイン",
             "artist": "back number"
         },
         {
             "rank": 14,
+            "title": "ハッピーエンド",
+            "artist": "back number"
+        },
+        {
+            "rank": 15,
             "title": "lulu.",
             "artist": "Mrs. GREEN APPLE"
         },
         {
-            "rank": 15,
-            "title": "Love Options",
-            "artist": "BESTie"
-        },
-        {
             "rank": 16,
-            "title": "高嶺の花子さん",
-            "artist": "back number"
-        },
-        {
-            "rank": 17,
             "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
             "artist": "YAO"
         },
         {
+            "rank": 17,
+            "title": "Love Options",
+            "artist": "BESTie"
+        },
+        {
             "rank": 18,
-            "title": "Soranji",
-            "artist": "Mrs. GREEN APPLE"
+            "title": "高嶺の花子さん",
+            "artist": "back number"
         },
         {
             "rank": 19,
-            "title": "HAPPY BIRTHDAY",
-            "artist": "back number"
+            "title": "Blue Jeans",
+            "artist": "HANA"
         },
         {
             "rank": 20,
